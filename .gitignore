@@ -1,0 +1,22 @@
+# Dependencies
+node_modules/
+
+# OS metadata
+.DS_Store
+Thumbs.db
+
+# Audio files (typically too large for Git)
+*.mp3
+*.wav
+*.m4a
+
+# Transcript outputs
+*.json
+
+# Exceptions for required JSON files
+!package.json
+!package-lock.json
+!example/transcript.json
+
+# If you want to include the example audio in Git, uncomment the line below:
+# !example/test_audio.mp3
